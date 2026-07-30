@@ -9,39 +9,21 @@ import Footer from "./components/Contact/Footer";
 
 import CursorGlow from "./components/CursorGlow/CursorGlow";
 import ScrollProgress from "./components/ScrollProgress/ScrollProgress";
-import Stars from "./components/Stars/Stars";
 
 function App() {
   return (
-    <div className="bg-[#050816] text-white min-h-screen overflow-x-hidden">
-      {/* Effects */}
-
+    <div className="bg-[#050816] min-h-screen overflow-x-hidden text-white">
       <ScrollProgress />
       <CursorGlow />
-      <Stars />
-
-      {/* Navbar */}
 
       <Navbar />
 
-      {/* Main Sections */}
-
-      <main>
-        <Hero />
-
-        <About />
-
-        <Skills />
-
-        <Projects />
-
-        <Timeline />
-
-        <Contact />
-      </main>
-
-      {/* Footer */}
-
+      <Hero />
+      <About />
+      <Skills />
+      <Projects />
+      <Timeline />
+      <Contact />
       <Footer />
     </div>
   );
